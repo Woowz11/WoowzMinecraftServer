@@ -1,0 +1,29 @@
+[20:05:27] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[20:05:29] [ServerMain/INFO]: No existing world data, creating new world
+[20:05:30] [ServerMain/INFO]: Loaded 1290 recipes
+[20:05:30] [ServerMain/INFO]: Loaded 1399 advancements
+[20:05:32] [Server thread/INFO]: Starting minecraft server version 1.21
+[20:05:32] [Server thread/INFO]: Loading properties
+[20:05:32] [Server thread/INFO]: Default game type: SURVIVAL
+[20:05:32] [Server thread/INFO]: Generating keypair
+[20:05:32] [Server thread/INFO]: Starting Minecraft server on *:25565
+[20:05:33] [Server thread/INFO]: Using default channel type
+[20:05:33] [Server thread/INFO]: Preparing level "world"
+[20:05:39] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[20:05:39] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[20:05:39] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[20:05:40] [Worker-Main-4/INFO]: Preparing spawn area: 2%
+[20:05:40] [Worker-Main-4/INFO]: Preparing spawn area: 2%
+[20:05:41] [Worker-Main-6/INFO]: Preparing spawn area: 4%
+[20:05:41] [Worker-Main-5/INFO]: Preparing spawn area: 18%
+[20:05:42] [Worker-Main-5/INFO]: Preparing spawn area: 18%
+[20:05:42] [Worker-Main-1/INFO]: Preparing spawn area: 18%
+[20:05:43] [Worker-Main-6/INFO]: Preparing spawn area: 51%
+[20:05:43] [Worker-Main-2/INFO]: Preparing spawn area: 51%
+[20:05:44] [Worker-Main-2/INFO]: Preparing spawn area: 51%
+[20:05:44] [Server thread/INFO]: Time elapsed: 5365 ms
+[20:05:44] [Server thread/INFO]: Done (11.195s)! For help, type "help"
+[20:10:14] [Server thread/INFO]: Stopping server
+[20:10:14] [Server thread/INFO]: Saving players
+[20:10:14] [Server thread/INFO]: Saving worlds
+[20:10:14] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
