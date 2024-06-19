@@ -1,0 +1,4 @@
+name: WoowzPlugin
+version: '${project.version}'
+main: org.woowz.woowzplugin.WoowzPlugin
+api-version: '1.20'

@@ -1,0 +1,4 @@
+name: WoowzPlugin
+version: '0.0.1'
+main: org.woowz.woowzplugin.WoowzPlugin
+api-version: '1.20'
