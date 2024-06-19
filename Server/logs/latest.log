@@ -1,29 +1,274 @@
-[20:05:27] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
-[20:05:29] [ServerMain/INFO]: No existing world data, creating new world
-[20:05:30] [ServerMain/INFO]: Loaded 1290 recipes
-[20:05:30] [ServerMain/INFO]: Loaded 1399 advancements
-[20:05:32] [Server thread/INFO]: Starting minecraft server version 1.21
-[20:05:32] [Server thread/INFO]: Loading properties
-[20:05:32] [Server thread/INFO]: Default game type: SURVIVAL
-[20:05:32] [Server thread/INFO]: Generating keypair
-[20:05:32] [Server thread/INFO]: Starting Minecraft server on *:25565
-[20:05:33] [Server thread/INFO]: Using default channel type
-[20:05:33] [Server thread/INFO]: Preparing level "world"
-[20:05:39] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
-[20:05:39] [Worker-Main-1/INFO]: Preparing spawn area: 2%
-[20:05:39] [Worker-Main-1/INFO]: Preparing spawn area: 2%
-[20:05:40] [Worker-Main-4/INFO]: Preparing spawn area: 2%
-[20:05:40] [Worker-Main-4/INFO]: Preparing spawn area: 2%
-[20:05:41] [Worker-Main-6/INFO]: Preparing spawn area: 4%
-[20:05:41] [Worker-Main-5/INFO]: Preparing spawn area: 18%
-[20:05:42] [Worker-Main-5/INFO]: Preparing spawn area: 18%
-[20:05:42] [Worker-Main-1/INFO]: Preparing spawn area: 18%
-[20:05:43] [Worker-Main-6/INFO]: Preparing spawn area: 51%
-[20:05:43] [Worker-Main-2/INFO]: Preparing spawn area: 51%
-[20:05:44] [Worker-Main-2/INFO]: Preparing spawn area: 51%
-[20:05:44] [Server thread/INFO]: Time elapsed: 5365 ms
-[20:05:44] [Server thread/INFO]: Done (11.195s)! For help, type "help"
-[20:10:14] [Server thread/INFO]: Stopping server
-[20:10:14] [Server thread/INFO]: Saving players
-[20:10:14] [Server thread/INFO]: Saving worlds
-[20:10:14] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[11:23:50] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[11:23:53] [ServerMain/INFO]: Loaded 7 recipes
+[11:23:56] [Server thread/INFO]: Starting minecraft server version 1.20.4
+[11:23:56] [Server thread/INFO]: Loading properties
+[11:23:56] [Server thread/INFO]: This server is running CraftBukkit version 4090-Spigot-b754dcc-38b1f49 (MC: 1.20.4) (Implementing API version 1.20.4-R0.1-SNAPSHOT)
+[11:23:58] [Server thread/INFO]: Debug logging is disabled
+[11:23:58] [Server thread/INFO]: Using 4 threads for Netty based IO
+[11:23:58] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[11:23:58] [Server thread/INFO]: Default game type: SURVIVAL
+[11:23:58] [Server thread/INFO]: Generating keypair
+[11:23:58] [Server thread/INFO]: Starting Minecraft server on 26.65.46.12:25565
+[11:23:58] [Server thread/INFO]: Using default channel type
+[11:23:58] [Server thread/INFO]: [WorldEdit] Loading WorldEdit v7.3.3+6788-6359df8
+[11:24:00] [Server thread/INFO]: Got request to register class com.sk89q.worldedit.bukkit.BukkitServerInterface with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@4f7c13b5]
+[11:24:00] [Server thread/INFO]: [WorldEdit] Default configuration file written: config.yml
+[11:24:00] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v7.3.3+6788-6359df8
+[11:24:00] [Server thread/INFO]: Registering commands with com.sk89q.worldedit.bukkit.BukkitServerInterface
+[11:24:00] [Server thread/INFO]: WEPIF: Updated config file
+[11:24:00] [Server thread/INFO]: WEPIF: Using the Bukkit Permissions API.
+[11:24:00] [Server thread/INFO]: Using com.sk89q.worldedit.bukkit.adapter.impl.v1_20_R3.PaperweightAdapter as the Bukkit adapter
+[11:24:05] [Server thread/INFO]: [WorldEdit] ====================================================
+[11:24:05] [Server thread/INFO]: [WorldEdit]  WorldEdit works better if you use Paper 
+[11:24:05] [Server thread/INFO]: [WorldEdit]  as your server software. 
+[11:24:05] [Server thread/INFO]: [WorldEdit]   
+[11:24:05] [Server thread/INFO]: [WorldEdit]  Paper offers significant performance improvements,
+[11:24:05] [Server thread/INFO]: [WorldEdit]  bug fixes, security enhancements and optional
+[11:24:05] [Server thread/INFO]: [WorldEdit]  features for server owners to enhance their server.
+[11:24:05] [Server thread/INFO]: [WorldEdit]   
+[11:24:05] [Server thread/INFO]: [WorldEdit]  Paper includes Timings v2, which is significantly
+[11:24:05] [Server thread/INFO]: [WorldEdit]  better at diagnosing lag problems over v1.
+[11:24:05] [Server thread/INFO]: [WorldEdit]   
+[11:24:05] [Server thread/INFO]: [WorldEdit]  All of your plugins should still work, and the
+[11:24:05] [Server thread/INFO]: [WorldEdit]  Paper community will gladly help you fix any issues.
+[11:24:05] [Server thread/INFO]: [WorldEdit]   
+[11:24:05] [Server thread/INFO]: [WorldEdit]  Join the Paper Community @ https://papermc.io
+[11:24:05] [Server thread/INFO]: [WorldEdit] ====================================================
+[11:24:05] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[11:24:05] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[11:24:05] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[11:24:05] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[11:24:05] [Server thread/INFO]: Preparing level "world"
+[11:24:05] [Server thread/INFO]: -------- World Settings For [world] --------
+[11:24:05] [Server thread/INFO]: View Distance: 10
+[11:24:05] [Server thread/INFO]: Simulation Distance: 10
+[11:24:05] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:24:05] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:24:05] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:24:05] [Server thread/INFO]: Arrow Despawn Rate: 1200 Trident Respawn Rate:1200
+[11:24:05] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:24:05] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:24:05] [Server thread/INFO]: Max TNT Explosions: 100
+[11:24:05] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Di 128 / Other 64
+[11:24:05] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true / Isa false
+[11:24:05] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:24:05] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:24:05] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:24:05] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:24:05] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:24:05] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:24:05] [Server thread/INFO]: Beetroot Growth Modifier: 100%
+[11:24:05] [Server thread/INFO]: Carrot Growth Modifier: 100%
+[11:24:05] [Server thread/INFO]: Potato Growth Modifier: 100%
+[11:24:05] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:24:05] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[11:24:05] [Server thread/INFO]: Vine Growth Modifier: 100%
+[11:24:05] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[11:24:05] [Server thread/INFO]: Bamboo Growth Modifier: 100%
+[11:24:05] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
+[11:24:05] [Server thread/INFO]: Kelp Growth Modifier: 100%
+[11:24:05] [Server thread/INFO]: TwistingVines Growth Modifier: 100%
+[11:24:05] [Server thread/INFO]: WeepingVines Growth Modifier: 100%
+[11:24:05] [Server thread/INFO]: CaveVines Growth Modifier: 100%
+[11:24:05] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313 Ocean: 14357621 Shipwreck: 165745295 End City: 10387313 Slime: 987234911 Nether: 30084232 Mansion: 10387319 Fossil: 14357921 Portal: 34222645
+[11:24:05] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:24:05] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:24:05] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1 Hopper Can Load Chunks: false
+[11:24:05] [Server thread/INFO]: Mob Spawn Range: 6
+[11:24:08] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[11:24:08] [Server thread/INFO]: View Distance: 10
+[11:24:08] [Server thread/INFO]: Simulation Distance: 10
+[11:24:08] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:24:08] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:24:08] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:24:08] [Server thread/INFO]: Arrow Despawn Rate: 1200 Trident Respawn Rate:1200
+[11:24:08] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:24:08] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:24:08] [Server thread/INFO]: Max TNT Explosions: 100
+[11:24:08] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Di 128 / Other 64
+[11:24:08] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true / Isa false
+[11:24:08] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:24:08] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:24:08] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:24:08] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:24:08] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:24:08] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:24:08] [Server thread/INFO]: Beetroot Growth Modifier: 100%
+[11:24:08] [Server thread/INFO]: Carrot Growth Modifier: 100%
+[11:24:08] [Server thread/INFO]: Potato Growth Modifier: 100%
+[11:24:08] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:24:08] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[11:24:08] [Server thread/INFO]: Vine Growth Modifier: 100%
+[11:24:08] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[11:24:08] [Server thread/INFO]: Bamboo Growth Modifier: 100%
+[11:24:08] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
+[11:24:08] [Server thread/INFO]: Kelp Growth Modifier: 100%
+[11:24:08] [Server thread/INFO]: TwistingVines Growth Modifier: 100%
+[11:24:08] [Server thread/INFO]: WeepingVines Growth Modifier: 100%
+[11:24:08] [Server thread/INFO]: CaveVines Growth Modifier: 100%
+[11:24:08] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313 Ocean: 14357621 Shipwreck: 165745295 End City: 10387313 Slime: 987234911 Nether: 30084232 Mansion: 10387319 Fossil: 14357921 Portal: 34222645
+[11:24:08] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:24:08] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:24:08] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1 Hopper Can Load Chunks: false
+[11:24:08] [Server thread/INFO]: Mob Spawn Range: 6
+[11:24:09] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[11:24:09] [Server thread/INFO]: View Distance: 10
+[11:24:09] [Server thread/INFO]: Simulation Distance: 10
+[11:24:09] [Server thread/INFO]: Item Despawn Rate: 6000
+[11:24:09] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[11:24:09] [Server thread/INFO]: Item Merge Radius: 2.5
+[11:24:09] [Server thread/INFO]: Arrow Despawn Rate: 1200 Trident Respawn Rate:1200
+[11:24:09] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[11:24:09] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[11:24:09] [Server thread/INFO]: Max TNT Explosions: 100
+[11:24:09] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Di 128 / Other 64
+[11:24:09] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true / Isa false
+[11:24:09] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[11:24:09] [Server thread/INFO]: Cane Growth Modifier: 100%
+[11:24:09] [Server thread/INFO]: Melon Growth Modifier: 100%
+[11:24:09] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[11:24:09] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[11:24:09] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[11:24:09] [Server thread/INFO]: Beetroot Growth Modifier: 100%
+[11:24:09] [Server thread/INFO]: Carrot Growth Modifier: 100%
+[11:24:09] [Server thread/INFO]: Potato Growth Modifier: 100%
+[11:24:09] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[11:24:09] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[11:24:09] [Server thread/INFO]: Vine Growth Modifier: 100%
+[11:24:09] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[11:24:09] [Server thread/INFO]: Bamboo Growth Modifier: 100%
+[11:24:09] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
+[11:24:09] [Server thread/INFO]: Kelp Growth Modifier: 100%
+[11:24:09] [Server thread/INFO]: TwistingVines Growth Modifier: 100%
+[11:24:09] [Server thread/INFO]: WeepingVines Growth Modifier: 100%
+[11:24:09] [Server thread/INFO]: CaveVines Growth Modifier: 100%
+[11:24:09] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313 Ocean: 14357621 Shipwreck: 165745295 End City: 10387313 Slime: 987234911 Nether: 30084232 Mansion: 10387319 Fossil: 14357921 Portal: 34222645
+[11:24:09] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[11:24:09] [Server thread/INFO]: Experience Merge Radius: 3.0
+[11:24:09] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1 Hopper Can Load Chunks: false
+[11:24:09] [Server thread/INFO]: Mob Spawn Range: 6
+[11:24:09] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[11:24:30] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-6/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-6/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-6/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-6/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-6/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-6/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-6/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-6/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-6/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-6/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-6/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-6/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-6/INFO]: Preparing spawn area: 0%
+[11:24:30] [Worker-Main-4/INFO]: Preparing spawn area: 0%
+[11:24:31] [Worker-Main-3/INFO]: Preparing spawn area: 2%
+[11:24:31] [Worker-Main-2/INFO]: Preparing spawn area: 4%
+[11:24:32] [Worker-Main-7/INFO]: Preparing spawn area: 4%
+[11:24:33] [Worker-Main-7/INFO]: Preparing spawn area: 86%
+[11:24:33] [Worker-Main-7/INFO]: Preparing spawn area: 86%
+[11:24:34] [Server thread/INFO]: Time elapsed: 24685 ms
+[11:24:34] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[11:24:51] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-5/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-4/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-4/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-4/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-4/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-4/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-4/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-4/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-4/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-4/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-7/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-7/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-7/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-7/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-7/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-7/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-7/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-7/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-7/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:51] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:52] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[11:24:52] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[11:24:53] [Worker-Main-4/INFO]: Preparing spawn area: 0%
+[11:24:53] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[11:24:54] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[11:24:54] [Worker-Main-7/INFO]: Preparing spawn area: 34%
+[11:24:55] [Worker-Main-5/INFO]: Preparing spawn area: 88%
+[11:24:55] [Server thread/INFO]: Time elapsed: 20601 ms
+[11:24:55] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[11:25:00] [Worker-Main-7/INFO]: Preparing spawn area: 0%
+[11:25:00] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[11:25:00] [Worker-Main-4/INFO]: Preparing spawn area: 0%
+[11:25:00] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[11:25:00] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[11:25:00] [Worker-Main-7/INFO]: Preparing spawn area: 0%
+[11:25:00] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[11:25:00] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[11:25:00] [Worker-Main-7/INFO]: Preparing spawn area: 0%
+[11:25:00] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[11:25:00] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[11:25:00] [Worker-Main-2/INFO]: Preparing spawn area: 4%
+[11:25:01] [Worker-Main-1/INFO]: Preparing spawn area: 43%
+[11:25:01] [Worker-Main-2/INFO]: Preparing spawn area: 93%
+[11:25:01] [Server thread/INFO]: Time elapsed: 6558 ms
+[11:25:01] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[11:25:01] [Server thread/INFO]: Done (56.782s)! For help, type "help"
+[11:25:02] [User Authenticator #1/INFO]: UUID of player Woowz11 is e7935851-50c2-3b01-bc55-178a6ad7231d
+[11:25:03] [Server thread/INFO]: Woowz11 joined the game
+[11:25:03] [Server thread/INFO]: Woowz11[/26.65.46.12:58241] logged in with entity id 288 at ([world]-36.79453411734091, 67.0, -94.60035375918824)
+[11:25:30] [Server thread/INFO]: Woowz11 issued server command: //set 0
+[11:25:32] [Server thread/INFO]: Woowz11 issued server command: //set 1
+[11:28:32] [Server thread/INFO]: Stopping server
+[11:28:32] [Server thread/INFO]: [WorldEdit] Disabling WorldEdit v7.3.3+6788-6359df8
+[11:28:32] [Server thread/INFO]: Unregistering com.sk89q.worldedit.bukkit.BukkitServerInterface from WorldEdit
+[11:28:32] [Server thread/INFO]: Saving players
+[11:28:32] [Server thread/INFO]: Woowz11 lost connection: Server closed
+[11:28:32] [Server thread/INFO]: Woowz11 left the game.
+[11:28:32] [Server thread/INFO]: Saving worlds
+[11:28:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
