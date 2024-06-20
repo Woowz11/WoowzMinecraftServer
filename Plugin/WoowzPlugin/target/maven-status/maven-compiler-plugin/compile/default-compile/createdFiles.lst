@@ -1,3 +1,7 @@
-org\woowz\woowzplugin\TypaiaScatinaScript.class
+org\woowz\woowzplugin\RandomEventsWorld.class
 org\woowz\woowzplugin\WoowzPlugin.class
-org\woowz\woowzplugin\PlayerJoinClass.class
+org\woowz\woowzplugin\commands\WCommandExplosion.class
+org\woowz\woowzplugin\ServerData.class
+org\woowz\woowzplugin\commands\WCommandSetSpeed.class
+org\woowz\woowzplugin\Events.class
+org\woowz\woowzplugin\Functions.class
